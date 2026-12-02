@@ -1,0 +1,14 @@
+[project]
+name = "user"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.162.5",
+    "psycopg2>=2.9.13",
+    "pydantic>=2.14.4",
+    "sqlalchemy>=2.0.58",
+    "uvicorn>=0.54.0",
+]
